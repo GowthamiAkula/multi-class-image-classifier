@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Dataset
+data/
+
+# Model files
+model/*.pth
+
+# Results
+results/*.json
+
+# Environment
+.env
+
+# Docker
+*.log
